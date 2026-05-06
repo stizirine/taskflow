@@ -1,0 +1,475 @@
+{
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "close": "Close",
+    "appName": "TaskFlow Pro",
+    "loading": "Loading…",
+    "all": "All items"
+  },
+  "nav": {
+    "features": "Features",
+    "pricing": "Pricing",
+    "contact": "Contact"
+  },
+  "landing": {
+    "hero": {
+      "badge": "Modern project management",
+      "title": "Manage your projects with power and simplicity",
+      "subtitle": "The power of Jira, the simplicity of Trello. Designed for modern teams from 2 to 50 people.",
+      "primaryCta": "Get started for free",
+      "secondaryCta": "Watch the demo",
+      "onboarding": "Full onboarding in <strong>10 min</strong>",
+      "boardHighlight": "Kanban board, backlog & teams ready out of the box",
+      "boardTitle": "Kanban board · Project Alpha",
+      "boardSubtitle": "Condensed view inspired by the PRD wireframe"
+    },
+    "board": {
+      "column": {
+        "todo": "TODO",
+        "inProgress": "IN PROGRESS",
+        "review": "REVIEW",
+        "done": "DONE"
+      },
+      "task": {
+        "tfp12": {
+          "title": "TFP-12 · Fix login",
+          "meta": "High · Alice"
+        },
+        "tfp15": {
+          "title": "TFP-15 · Add i18n",
+          "meta": "Medium · —"
+        },
+        "tfp8": {
+          "title": "TFP-8 · Setup front",
+          "meta": "Medium · Bob"
+        },
+        "tfp5": {
+          "title": "TFP-5 · API users",
+          "meta": "Low · Carol"
+        },
+        "tfp1": {
+          "title": "TFP-1 · Setup backend",
+          "meta": "Done"
+        },
+        "tfp2": {
+          "title": "TFP-2 · Database",
+          "meta": "Done"
+        }
+      }
+    },
+    "contact": {
+      "badge": "Contact",
+      "title": "Let's talk about your team.",
+      "subtitle": "Leave your details and get a personalized Taskflow demo tailored to your organization.",
+      "point1": "Response within 24 business hours.",
+      "point2": "No commitment, just a concrete discussion about your needs.",
+      "fullName": {
+        "label": "Full name",
+        "error": "Please enter a valid name."
+      },
+      "company": {
+        "label": "Organization (optional)"
+      },
+      "email": {
+        "label": "Work email",
+        "error": "Please enter a valid email."
+      },
+      "message": {
+        "label": "Context & goals (optional)"
+      },
+      "submit": "Request a personalized demo",
+      "sending": "Sending…",
+      "success": "Message sent. We'll get back to you within 24 business hours.",
+      "error": "Sending failed. Please try again or contact us by email.",
+      "privacy": "We use your information only to follow up with you about Taskflow."
+    },
+    "features": {
+      "title": "Everything you need to run your projects",
+      "subtitle": "From Kanban boards to backlog and teams: one platform to stay aligned.",
+      "f1": {
+        "title": "Kanban board & backlog",
+        "desc": "Overview of tasks, customizable columns, and prioritized backlog so nothing falls through the cracks."
+      },
+      "f2": {
+        "title": "Teams & roles",
+        "desc": "Create teams, assign tasks, and track progress without leaving the tool."
+      },
+      "f3": {
+        "title": "Quick to deploy",
+        "desc": "Onboarding in minutes, no heavy training. Ideal for teams of 2 to 50."
+      },
+      "f4": {
+        "title": "Security & privacy",
+        "desc": "Your data hosted in Europe, with controlled access and per-project visibility."
+      }
+    },
+    "footer": {
+      "copy": "© {{year}} TaskFlow Pro. All rights reserved."
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Sign in",
+      "subtitle": "Sign in to access your workspace.",
+      "emailLabel": "Email",
+      "emailPlaceholder": "you@example.com",
+      "passwordLabel": "Password",
+      "passwordPlaceholder": "••••••••",
+      "submit": "Sign in",
+      "submitting": "Signing in…",
+      "noAccount": "Don’t have an account yet?",
+      "goToRegister": "Create an account",
+      "emailInvalid": "Invalid email",
+      "passwordRequired": "Required"
+    },
+    "register": {
+      "title": "Create account",
+      "subtitle": "Join TaskFlow Pro in seconds.",
+      "firstName": "First name",
+      "lastName": "Last name",
+      "email": "Email",
+      "password": "Password",
+      "submit": "Create my account",
+      "submitting": "Creating account…",
+      "hasAccount": "Already have an account?",
+      "goToLogin": "Sign in"
+    },
+    "errors": {
+      "loginFailed": "Login failed. Please check your credentials.",
+      "registerFailed": "Sign up failed. Please try again."
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome, {{name}}",
+    "stats": {
+      "myTasks": "My assigned tasks",
+      "inProgress": "In progress",
+      "activeSprints": "Active sprints",
+      "overdue": "Overdue",
+      "total": "Total tickets"
+    },
+    "myTasks": {
+      "title": "My tasks",
+      "viewAll": "View all",
+      "empty": "No tasks assigned to you at the moment."
+    },
+    "statusBreakdown": {
+      "title": "Tickets by status"
+    },
+    "recentActivity": {
+      "title": "Recent activity",
+      "empty": "No recent activity.",
+      "updated": "updated"
+    },
+    "orgs": {
+      "title": "My organizations",
+      "empty": "No organizations yet. Create one to get started.",
+      "create": "Create organization",
+      "createSubmit": "Create"
+    },
+    "board": {
+      "title": "Projects & board",
+      "comingSoon": "Kanban board and projects coming soon."
+    },
+    "errors": {
+      "statsLoad": "Failed to load dashboard stats.",
+      "myTicketsLoad": "Failed to load your tickets.",
+      "recentActivityLoad": "Failed to load recent activity."
+    },
+    "logout": "Sign out"
+  },
+  "appNav": {
+    "ariaLabel": "Main navigation",
+    "main": "Navigation",
+    "comingSoon": "Coming soon.",
+    "expand": "Expand menu",
+    "collapse": "Collapse menu",
+    "sections": {
+      "main": "Main",
+      "admin": "Administration"
+    },
+    "items": {
+      "dashboard": "Overview",
+      "organizations": "Organizations",
+      "projects": "Projects",
+      "team": "Team",
+      "settings": "Settings",
+      "adminUsers": "Users",
+      "adminBilling": "Billing"
+    }
+  },
+  "organizations": {
+    "invite": "Invite member",
+    "inviteHelper": "Send an invitation by email. The recipient can accept and join the organization.",
+    "inviteSubmit": "Send invitation",
+    "inviteRoleLabel": "Member role",
+    "role": {
+      "manager": "Manager",
+      "member": "Member"
+    },
+    "create": "Create organization",
+    "createTitle": "New organization",
+    "createHelper": "As an app admin, you can create an organization. You will be its administrator.",
+    "managerEmailLabel": "Manager email (optional)",
+    "managerEmailPlaceholder": "manager@example.com",
+    "loadError": "Failed to load organizations."
+  },
+  "projects": {
+    "title": "Projects",
+    "untitled": "Untitled project",
+    "loadingProject": "Loading project...",
+    "helper": "List of your projects (MVP).",
+    "empty": "No projects yet.",
+    "create": "Create project",
+    "createTitle": "New project",
+    "createHelper": "Create a project for your organization.",
+    "createSubmit": "Create project",
+    "name": "Project name",
+    "key": "Project key (e.g. TFP, WEB)",
+    "description": "Description (optional)",
+    "team": "Team",
+    "noTeam": "No team",
+    "archived": "Archived",
+    "loadError": "Failed to load projects.",
+    "updateError": "Failed to update project.",
+    "archivedError": "Cannot create tickets in an archived project.",
+    "archive": "Archive",
+    "unarchive": "Unarchive",
+    "archivedBadge": "Archived",
+    "dashboardTitle": "Project dashboard",
+    "dashboardHelper": "Overview of the project and its backlog.",
+    "loadingProject": "Loading project…"
+  },
+  "backlog": {
+    "title": "Backlog",
+    "quickCreatePlaceholder": "Quickly add a ticket (title)…",
+    "quickCreateSubmit": "Add",
+    "empty": "No tickets in the backlog yet.",
+    "filters": {
+      "status": "Status",
+      "priority": "Priority",
+      "search": "Search",
+      "apply": "Filter",
+      "reset": "Reset"
+    },
+    "sprintViewPlaceholder": "Sprint-specific backlog view coming soon."
+  },
+  "sprints": {
+    "title": "Sprints",
+    "empty": "No sprints yet.",
+    "create": "Create sprint",
+    "edit": "Edit sprint",
+    "start": "Start sprint",
+    "complete": "Complete sprint",
+    "createDefaultName": "Sprint",
+    "planned": "Planned",
+    "active": "Active",
+    "completed": "Completed",
+    "plannedHelper": "Assign tickets to this sprint from the backlog.",
+    "next": "Next sprint",
+    "view": {
+      "board": "Board",
+      "details": "Details",
+      "burndown": "Burndown",
+      "reports": "Reports",
+      "goals": "Goals",
+      "openBoard": "Open board"
+    },
+    "actions": {
+      "complete": "Complete sprint"
+    },
+    "completeModal": {
+      "title": "Complete sprint",
+      "done": "Completed tickets",
+      "incomplete": "Incomplete tickets",
+      "incompleteQuestion": "What to do with incomplete tickets?",
+      "moveToBacklog": "Move them back to backlog",
+      "moveToNext": "Move them to {{sprint}}"
+    },
+    "tickets": {
+      "title": "Sprint tickets",
+      "empty": "No tickets in this sprint."
+    },
+    "fields": {
+      "name": "Sprint name",
+      "namePlaceholder": "Ex: Sprint 1",
+      "goal": "Sprint goal",
+      "goalPlaceholder": "Describe the main objective of this sprint...",
+      "status": "Status",
+      "startDate": "Start date",
+      "endDate": "End date"
+    },
+    "goal": {
+      "empty": "No goal defined for this sprint."
+    },
+    "burndownError": "Failed to load burndown.",
+    "velocityError": "Failed to load velocity.",
+    "loadError": "Failed to load sprints.",
+    "createError": "Failed to create sprint.",
+    "updateError": "Failed to update sprint.",
+    "alreadyActive": "A sprint is already active for this project. Complete or close it first."
+  },
+  "epics": {
+    "title": "Epics",
+    "empty": "No epics yet.",
+    "create": "Create epic",
+    "name": "Epic name",
+    "description": "Description (optional)",
+    "progress": "{{value}}% completed",
+    "clearFilter": "Show all tickets"
+  },
+  "tickets": {
+    "detailTitle": "Ticket details",
+    "save": "Save changes",
+    "noSelection": "Select a ticket in the backlog to see its details.",
+    "fields": {
+      "title": "Title",
+      "description": "Description",
+      "descriptionPlaceholder": "Describe the context, expectations, steps, etc.",
+      "type": "Type",
+      "status": "Status",
+      "priority": "Priority",
+      "storyPoints": "Story points",
+      "assignee": "Assignee",
+      "unassigned": "Unassigned",
+      "epic": "Epic",
+      "reporter": "Reporter",
+      "noReporter": "No reporter",
+      "noEpic": "No epic",
+      "created": "Created",
+      "updated": "Updated",
+      "titlePlaceholder": "Ticket title..."
+    },
+    "type": {
+      "EPIC": "Epic",
+      "STORY": "Story",
+      "TASK": "Task",
+      "BUG": "Bug",
+      "SUBTASK": "Sub-task"
+    },
+    "status": {
+      "TODO": "To do",
+      "IN_PROGRESS": "In progress",
+      "IN_REVIEW": "In review",
+      "DONE": "Done"
+    },
+    "priority": {
+      "HIGHEST": "Highest",
+      "HIGH": "High",
+      "MEDIUM": "Medium",
+      "LOW": "Low",
+      "LOWEST": "Lowest"
+    },
+    "list": {
+      "count": "tickets"
+    },
+    "filters": {
+      "searchPlaceholder": "Search tickets...",
+      "allTypes": "All types",
+      "allPriorities": "All priorities",
+      "clear": "Clear filters"
+    }
+  },
+  "tickets.subtasks": {
+    "title": "Sub-tasks",
+    "empty": "No sub-tasks yet.",
+    "quickPlaceholder": "Add a sub-task (title)…"
+  },
+  "comments": {
+    "title": "Comments",
+    "empty": "No comments yet.",
+    "placeholder": "Add a comment…",
+    "submit": "Post"
+  },
+  "teams": {
+    "helper": "Manage your teams and their members.",
+    "empty": "No teams yet.",
+    "create": "Create team",
+    "createTitle": "New team",
+    "createHelper": "Create a team to group members by project or domain.",
+    "createSubmit": "Create team",
+    "name": "Team name",
+    "description": "Description (optional)",
+    "membersCount": "{{count}} member(s)",
+    "manageMembers": "Manage members",
+    "manageMembersTitle": "Manage members – {{team}}",
+    "addMember": "Add member",
+    "add": "Add",
+    "remove": "Remove",
+    "currentMembers": "Current members",
+    "noMembers": "No members in this team yet.",
+    "noAvailableMembers": "All organization members are already in this team.",
+    "selectMember": "Select a member to add...",
+    "invite": "Invite",
+    "inviteTitle": "Invite new member to {{team}}",
+    "inviteHelper": "Send an email invitation to someone not yet in the organization.",
+    "sendInvite": "Send invitation",
+    "loadError": "Failed to load teams.",
+    "list": {
+      "title": "Teams",
+      "count": "{{count}} team(s)"
+    },
+    "table": {
+      "team": "Team",
+      "members": "Members",
+      "actions": "Actions"
+    },
+    "stats": {
+      "totalMembers": "Total members",
+      "totalMembersHelper": "Total across all teams",
+      "activeTasks": "Active tasks",
+      "activeTasksHelper": "Tasks in progress",
+      "capacity": "Capacity",
+      "capacityHelper": "Team utilization"
+    }
+  },
+  "members": {
+    "loadError": "Failed to load members."
+  },
+  "org": {
+    "name": "Name",
+    "slug": "Slug (URL)",
+    "description": "Description (optional)",
+    "namePlaceholder": "My team",
+    "slugPlaceholder": "my-team",
+    "backToDashboard": "← Dashboard",
+    "detailComingSoon": "Organization detail and board coming soon."
+  },
+  "invitation": {
+    "accept": {
+      "title": "Accept invitation",
+      "subtitle": "Complete your profile to join the team.",
+      "subtitleWithOrg": "Complete your profile to join {{org}}.",
+      "submit": "Join organization",
+      "submitting": "Creating account…",
+      "invalid": "This invitation is no longer valid.",
+      "error": "Something went wrong while accepting the invitation."
+    }
+  },
+  "reports": {
+    "helper": "Track your team's performance with integrated agile reports.",
+    "view": "View report",
+    "burndown": {
+      "title": "Burndown chart",
+      "helper": "Visualize remaining work and risk of not finishing the sprint on time.",
+      "noData": "Select an active sprint to view the burndown."
+    },
+    "velocity": {
+      "title": "Velocity chart",
+      "helper": "Analyze points completed per sprint to estimate future capacity.",
+      "noData": "No velocity data available."
+    },
+    "cfd": {
+      "title": "Cumulative flow diagram",
+      "helper": "Track workflow over time to spot bottlenecks.",
+      "comingSoon": "Feature coming soon.",
+      "noData": "No CFD data available."
+    }
+  }
+}
+

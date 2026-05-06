@@ -1,0 +1,159 @@
+:root {
+  color-scheme: dark;
+  --bg-page: #020617;
+  --bg-elevated: #020617;
+  --border-subtle: rgba(148, 163, 184, 0.25);
+  --text-primary: #e5e7eb;
+  --text-muted: #9ca3af;
+  --accent: #facc15;
+  --accent-soft: rgba(250, 204, 21, 0.12);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(250, 204, 21, 0.16), transparent 55%),
+    radial-gradient(circle at bottom right, rgba(56, 189, 248, 0.18), transparent 55%),
+    var(--bg-page);
+  color: var(--text-primary);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif;
+}
+
+app-root,
+app {
+  display: block;
+  min-height: 100vh;
+}
+
+.landing-shell {
+  display: flex;
+  flex-direction: column;
+}
+
+.landing-main {
+  max-width: 72rem;
+  margin-inline: auto;
+}
+
+.landing-hero {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+@media (min-width: 960px) {
+  .landing-hero {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+}
+
+.landing-hero-left {
+  flex: 1.2;
+}
+
+.landing-hero-board {
+  flex: 1;
+  display: none;
+}
+
+@media (min-width: 960px) {
+  .landing-hero-board {
+    display: block;
+  }
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.9);
+}
+
+header > div,
+header nav,
+header .flex {
+  max-width: 72rem;
+  margin-inline: auto;
+}
+
+section {
+  margin-bottom: 3.5rem;
+}
+
+#features,
+#contact {
+  scroll-margin-top: 5rem;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+input,
+textarea {
+  font-family: inherit;
+  font-size: 0.9rem;
+  color: var(--text-primary);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--text-muted);
+}
+
+form {
+  border-radius: 1.25rem;
+  border: 1px solid var(--border-subtle);
+  background: radial-gradient(circle at top, rgba(15, 23, 42, 0.95), rgba(15, 23, 42, 0.96));
+}
+
+form button[type='submit'] {
+  cursor: pointer;
+}
+
+.landing-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  max-width: 64rem;
+  margin-inline: auto;
+  margin-top: 4rem;
+}
+
+@media (min-width: 960px) {
+  .landing-contact {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+}
+
+.landing-contact-copy {
+  flex: 1.1;
+}
+
+.landing-contact-form {
+  flex: 1;
+}
